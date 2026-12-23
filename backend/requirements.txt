@@ -1,0 +1,75 @@
+
+# ==========================================
+# TicketPilot AI - Backend Dependencies
+# ==========================================
+
+# FastAPI & Server
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Logging
+
+logfire 
+
+# Configuration & Validation
+pydantic
+pydantic-settings
+email-validator
+
+# Database - PostgreSQL
+sqlalchemy
+asyncpg
+psycopg[binary]
+alembic
+
+# Caching
+
+redis 
+aio-pika
+
+# AI & Agentic Framework
+langchain
+langchain-core
+langchain-openai
+langgraph
+langgraph-checkpoint-postgres
+
+# Azure OpenAI
+openai
+azure-identity
+
+# RAG & Vector Database
+pgvector
+pypdf
+python-docx
+tiktoken
+
+# Redis
+redis
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt
+
+# HTTP Client
+httpx
+aiohttp
+
+# Logging & Observability
+structlog
+python-json-logger
+
+# Environment
+python-dotenv
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+respx
+
+# Code Quality
+ruff
+mypy
